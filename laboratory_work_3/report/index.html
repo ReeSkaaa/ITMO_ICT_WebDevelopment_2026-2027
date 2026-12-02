@@ -12,6 +12,8 @@
         <link rel="prev" href="../../laboratory_work_2/report/">
       
       
+        <link rel="next" href="../../laboratory_work_4/report/">
+      
       
         
       
@@ -489,6 +491,33 @@
   
 </nav>
       
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../laboratory_work_4/report/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Лабораторная работа №4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
     </li>
   
 
@@ -1724,6 +1753,102 @@ class EmployeeDetailView(generics.RetrieveAPIView):
 <p>Для вывода информации о текущем пользователе djoser есть уже встроенный готовый эндпоинт /users/me</p>
 <p><img alt="" src="../images/users_me.png" /></p>
 <p><img alt="" src="../images/puskin_users_me.png" /></p>
+<p>1) Марка самолета, котора летает чаще всего по маршруту
+<div class="highlight"><pre><span></span><code>&gt;&gt;&gt; route = Route.objects.filter(
+...     departure_point__airport_name="Пулково",
+...     destination_point__airport_name__icontains="Сочи"
+... ).first()
+&gt;&gt;&gt; most_frequent_type = (
+...     Flight.objects.filter(route=route)
+...     .values(
+...         "aircraft__aircraft_type__aircraft_type_id",
+...         "aircraft__aircraft_type__manufacturer_name",
+...         "aircraft__aircraft_type__model"
+...     )
+...     .annotate(flights_count=Count("flight_id"))
+...     .order_by("-flights_count")
+...     .first()
+... )
+&gt;&gt;&gt; 
+&gt;&gt;&gt; print(most_frequent_type)
+{'aircraft__aircraft_type__aircraft_type_id': 1, 'aircraft__aircraft_type__manufactu
+rer_name': 'Boeing Commercial Airplanes', 'aircraft__aircraft_type__model': 'Boeing 737-800', 'flights_count': 1}
+</code></pre></div></p>
+<p>2) Выбрать маршрут/маршруты, по которым летают рейсы, заполненные менее чем на XX %</p>
+<div class="highlight"><pre><span></span><code>threshold = 95.0  # Укажите нужный порог (XX %), например 95% или 50%
+
+underfilled_routes = (
+    Route.objects.annotate(
+        fill_percent=ExpressionWrapper(
+            F("flights__sold_tickets") * 100.0 / F("flights__aircraft__seat_count"),
+            output_field=FloatField()
+        )
+    )
+    .filter(fill_percent__lt=threshold)
+    .distinct()
+)
+
+print(list(underfilled_routes))
+
+
+
+print(list(underfilled_routes))
+[&lt;Route: Пулково -&gt; Международный аэропорт Сочи им. В. И. Севастьянова&gt;, &lt;Route: Шереметьево -&gt; Международный аэропорт Сочи им. В. И. Севастьянова&gt;]
+</code></pre></div>
+<p>3) Определить наличие свободных мест на заданный рейс
+<div class="highlight"><pre><span></span><code>flight = Flight.objects.select_related("aircraft").get(flight_number="SU-6561")
+free_seats = flight.aircraft.seat_count - flight.sold_tickets
+has_free_seats = free_seats &gt; 0
+
+print(f"Рейс {flight.flight_number}: свободно {free_seats} мест (есть места: {has_free_seats})")
+
+
+
+Рейс SU-6561: свободно 25 мест (есть места: True)
+</code></pre></div></p>
+<p>4) Определить количество самолётов, находящихся в ремонте</p>
+<div class="highlight"><pre><span></span><code>in_repair_count = Aircraft.objects.filter(technical_status__icontains="ремонт").count()
+print("Самолётов в ремонте:", in_repair_count)
+
+Самолётов в ремонте: 0
+</code></pre></div>
+<p>5) Определить количество работников компании-авиаперевозчика
+<div class="highlight"><pre><span></span><code>airline_name = "Аэрофлот"
+
+employees_count = Employee.objects.filter(
+    company__company_name=airline_name,
+    end_date__isnull=True
+).count()
+
+print(f"Количество работников ({airline_name}):", employees_count)
+
+Количество работников (Аэрофлот): 5
+</code></pre></div></p>
+<p>6) Отчёт о бортах компании-владельца по маркам с характеристикой марки</p>
+<p><div class="highlight"><pre><span></span><code>&gt;&gt;&gt; airline = Airline.objects.get(name="Аэрофлот")
+
+# Общее количество бортов компании
+&gt;&gt;&gt; total_aircrafts = Aircraft.objects.filter(airline=airline).count()
+&gt;&gt;&gt; print(f"Всего бортов у {airline.name}: {total_aircrafts}")
+Всего бортов у Аэрофлот: 3
+
+# Количество бортов по каждой марке с характеристиками
+&gt;&gt;&gt; report = (
+...     AircraftType.objects.filter(aircrafts__airline=airline)
+...     .annotate(board_count=Count("aircrafts"))
+...     .values("manufacturer", "model_name", "description", "board_count")
+... )
+&gt;&gt;&gt; for item in report:
+...     print(item)
+{'manufacturer': 'Airbus', 'model_name': 'A320neo', 'description': 'Узкофюзеляжный среднемагистральный лайнер', 'board_count': 2}
+{'manufacturer': 'Boeing', 'model_name': '737-800', 'description': 'Узкофюзеляжный реактивный пассажирский самолёт', 'board_count': 1}
+</code></pre></div>
+<div class="highlight"><pre><span></span><code>Компания: Аэрофлот | Всего бортов: 2
+
+
+Марка: Airbus Airbus A320neo | Бортов: 1 | Характеристика: Улучшенная версия узкофюзеляжного лайнера с новыми экономичными двигателями и законцовками крыла.
+Марка: Boeing Commercial Airplanes Boeing 737-800 | Бортов: 1 | Характеристика: Узкофюзеляжный среднемагистральный пассажирский самолет семейства Next Generation.  
+</code></pre></div></p>
 
 
 

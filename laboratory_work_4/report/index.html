@@ -1,0 +1,1352 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+      
+        <link rel="prev" href="../../laboratory_work_3/report/">
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.1">
+    
+    
+      
+        <title>Лабораторная работа №4 - Лабораторные работы — Степанова Екатерина</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    <body dir="ltr">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#4-vuejs" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="Лабораторные работы — Степанова Екатерина" class="md-header__button md-logo" aria-label="Лабораторные работы — Степанова Екатерина" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Лабораторные работы — Степанова Екатерина
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Лабораторная работа №4
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Лабораторные работы — Степанова Екатерина" class="md-nav__button md-logo" aria-label="Лабораторные работы — Степанова Екатерина" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Лабораторные работы — Степанова Екатерина
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Главная
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../laboratory_work_1/report/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Лабораторная работа №1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../laboratory_work_2/report/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Лабораторная работа №2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../laboratory_work_3/report/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Лабораторная работа №3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Лабораторная работа №4
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Лабораторная работа №4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#vuejs-devtools" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Vue.js devtools
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Компоненты, роутинг
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Создание первого компонента
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Выполнение лабораторной работы
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Выполнение лабораторной работы">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#c" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Теперь пробежимcя подробно по каждому файлу
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Теперь пробежимcя подробно по каждому файлу">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#indexhtml" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        index.html
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#viteconfigjs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        vite.config.js
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#mainjs-vue" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        main.js — запуск Vue
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#pluginsvuetifyjs-vuetify" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        plugins/vuetify.js — подключение Vuetify
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#appvue" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        App.vue — главный компонент
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#vuejs-devtools" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Vue.js devtools
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Компоненты, роутинг
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Создание первого компонента
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Выполнение лабораторной работы
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Выполнение лабораторной работы">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#c" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Теперь пробежимcя подробно по каждому файлу
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Теперь пробежимcя подробно по каждому файлу">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#indexhtml" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        index.html
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#viteconfigjs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        vite.config.js
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#mainjs-vue" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        main.js — запуск Vue
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#pluginsvuetifyjs-vuetify" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        plugins/vuetify.js — подключение Vuetify
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#appvue" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        App.vue — главный компонент
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="4-vuejs">Лабораторная работа 4. Клиентская часть на Vue.js</h1>
+<p>При выполнении работы я опиралась на предоставленные практические материалы.</p>
+<p>Вся работа с Vue и зависимостями будет происходить через NPM (Node Package
+Manager). Для начала необходимо установить node.js и npm.</p>
+<p>После успешной установки node и npm (ориентироваться следует на последние
+LTS-версии, который на момент написания соответствуют 16.18.0 и 8.19.2,
+соответственно) можно переходить к установке vue.</p>
+<p>Для установки vue требуется выполнить следующую команду в терминале
+(важное уточнение: в unix-системах нужно вызывать эту команду с правами
+суперпользователя):</p>
+<p><code>$ npm install -g @vue/cli</code></p>
+<p>После выполнения этой команды на компьютере будет установлен vue и vue-cli
+(инструмент, необходимый для того, чтобы облегчить работу с инициализацией
+проекта на vue).
+Теперь, когда vue и vue-cli глобально установлены, можно приступать к
+инициализации проекта:</p>
+<p><code>$ npm init vue@latest</code></p>
+<p>Далее необходимо следовать шагам, которые предлагает CLI-утилита:</p>
+<div class="highlight"><pre><span></span><code>Vue.js - The Progressive JavaScript Framework
+? Project name: › vue-project
+</code></pre></div>
+<p>Дальше CLI-утилита спрашивает про различные опции, которые помогают
+определить базовую архитектуру проекта.</p>
+<p>Для запуска проекта необходимо перейти в директорию проекта:</p>
+<p><code>$ cd vue-project</code></p>
+<p>Установить зависимости:</p>
+<p><code>$ npm install</code></p>
+<p>Далее необходимо запустить проект следующей командой:</p>
+<p><code>$ npm run dev</code></p>
+<p>В случае удачного запуска в консоли отобразится адрес, на котором запустился
+проект:</p>
+<p><img alt="" src="../images/%D1%83%D0%B4%D0%B0%D1%87%D0%BD%D1%8B%D0%B9_%D0%B7%D0%B0%D0%BF%D1%83%D1%81%D0%BA.png" /></p>
+<p>После перехода по указанному в консоли url-адресу, отобразится стартовая
+страница vue.js:</p>
+<p><img alt="" src="../images/%D0%B7%D0%B0%D0%BF%D1%83%D1%81%D0%BA.png" /></p>
+<h2 id="vuejs-devtools">Vue.js devtools</h2>
+<p>Для удобства работы рекомендуется установить Vue.js devtools. Скачать можно
+по ссылке
+https://chrome.google.com/webstore/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbp
+d?hl=RU
+В случае выполнения данной практики, позволяет просматривать состав
+компонентов и данные в них.</p>
+<h2 id="_1">Компоненты, роутинг</h2>
+<p>При изучении данной темы, я опиралась на предоставленное в методичке видео: https://youtu.be/0jPwrj5f8no</p>
+<p>Вот некоторая теория:</p>
+<p><img alt="" src="../images/spa_mpa.png" /></p>
+<p>Чем синглпейджевое приложение отличается от мультипейджевого?</p>
+<p>В мультистраничном приложении мы отправляем какой-то get-request и сервер отвечает нам каким-то ответом, при этом все взаимодействие происходи именно на самом сервере.</p>
+<p>На клиенте мы делаем какой-то запрос, сервер его обрабатывает и в ответ отдает готовую html-страницу.</p>
+<p>А в синглпейджевом приложении у нас есть такая штука как AJAX(асинхронность), по сути клиент  и сервер это 2 отдельных приложения.</p>
+<p>Клиент - веб приложение на js, которое крутится в веб-браузере клиента, а сервер - приложение, которое может быть написан на чем угодно(например, на джанге)</p>
+<p><img alt="" src="../images/%D0%B4%D0%B2%D0%B0%20%D0%BF%D0%BE%D0%B4%D1%85%D0%BE%D0%B4%D0%B0%20%D1%80%D0%BE%D1%83%D1%82%D0%B8%D0%BD%D0%B3%D0%B0.png" /></p>
+<p>Но при реализации роутера в лаборатной работе я использовала специальную библиотеку Vue Router - официальная библиотека маршрутизации для Vue.js. Она связывает URL в адресной строке браузера с компонентами Vue и позволяет строить одностраничные приложения (SPA) без перезагрузки страницы.</p>
+<div class="highlight"><pre><span></span><code>import { createRouter, createWebHistory } from 'vue-router'
+import { auth } from './auth'
+import Login from './views/Login.vue'
+import Register from './views/Register.vue'
+import Dashboard from './views/Dashboard.vue'
+import Profile from './views/Profile.vue'
+import DataPage from './views/DataPage.vue'
+
+const routes = [
+  { path: '/login', component: Login, meta: { guest: true } },
+  { path: '/register', component: Register, meta: { guest: true } },
+  { path: '/', component: Dashboard },
+  { path: '/profile', component: Profile },
+  { path: '/flights', component: DataPage, props: { resource: 'flights', title: 'Рейсы', endpoint: '/airport/flights/' } },
+  { path: '/aircraft', component: DataPage, props: { resource: 'aircraft', title: 'Самолёты', endpoint: '/airport/aircrafts/' } },
+  { path: '/employees', component: DataPage, props: { resource: 'employees', title: 'Сотрудники', endpoint: '/airport/employees/' } },
+  { path: '/crews', component: DataPage, props: { resource: 'crews', title: 'Экипажи', endpoint: '/airport/crews/' } },
+]
+
+const router = createRouter({ history: createWebHistory(), routes })
+
+// Без входа можно открыть только вход и регистрацию
+router.beforeEach((to) =&gt; {
+  if (!to.meta.guest &amp;&amp; !auth.token) return '/login'
+  if (to.meta.guest &amp;&amp; auth.token) return '/'
+})
+
+export default router
+</code></pre></div>
+<p>Для начала я импортирую createRouter и createWebHistory.</p>
+<p>createRouter -  создаёт сам экземпляр роутера, который вы потом подключаете в main.js через app.use(router)</p>
+<p>createWebHistory() - включает «чистые» URL без решётки # (например, site.ru/flights вместо site.ru/#/flights), используя стандартный History API браузера.</p>
+<p>Далее я создаю массив маршрутов, где связываются адреса в веб-браузере(path) с конкретными компонентами.</p>
+<p>Здесь есть вот такие поля meta:</p>
+<p><div class="highlight"><pre><span></span><code>{ path: '/login', component: Login, meta: { guest: true } }
+</code></pre></div>
+Они нужны для разделения прав, guest: true означает, что страницы только для гостей, все остальные страницы без этого фага по умолчанию считаются закрытыми.</p>
+<div class="highlight"><pre><span></span><code>{ path: '/', component: Dashboard },
+{ path: '/profile', component: Profile },
+</code></pre></div>
+<p>Вот есть обычные какие-то страницы, при переходе, например /profile отрисуется Profile.vue</p>
+<p>Также есть переиспользование одного компонента через props.</p>
+<p><div class="highlight"><pre><span></span><code>{ path: '/flights', component: DataPage, props: { resource: 'flights', title: 'Рейсы', endpoint: '/airport/flights/' } },
+{ path: '/aircraft', component: DataPage, props: { resource: 'aircraft', title: 'Самолёты', endpoint: '/airport/aircrafts/' } },
+{ path: '/employees', component: DataPage, props: { resource: 'employees', title: 'Сотрудники', endpoint: '/airport/employees/' } }
+</code></pre></div>
+Вместо того, чтобы плодить кучу однотипных страниц, мы будем их переиспользовать, благодаря универсальной компоненте DataPage.vue.</p>
+<p>Свойство props: { ... } автоматически передаёт эти данные в DataPage.vue как обычные входные параметры (defineProps(['resource', 'title', 'endpoint'])). Компонент сам понимает, какой заголовок показать и на какой адрес бэкенда сделать запрос.</p>
+<p>Также я дополнительно узнала как можно защитить свою страницу, если пользователь не авторизован.</p>
+<div class="highlight"><pre><span></span><code>// Без входа можно открыть только вход и регистрацию
+router.beforeEach((to) =&gt; {
+  if (!to.meta.guest &amp;&amp; !auth.token) return '/login'
+})
+
+export default router
+</code></pre></div>
+<p>Что это значит?</p>
+<p>to - объект маршрута, куда пользователь пытается перейти</p>
+<p>условие (!to.meta.guest &amp;&amp; !auth.token) - если страница, куда мы пытаемя перейти и токена авторизации нет, то роутер переправляет на страницу логина</p>
+<p>Создает главный объект маршрутизатора const router = createRouter({ history: createWebHistory(), routes })</p>
+<p>Использование официальных библиотек маршрутизации (таких как Vue Router) - это общепринятый отраслевой стандарт и лучшая практика.</p>
+<h2 id="_2">Создание первого компонента</h2>
+<p>Для этого необходимо создать отельный компонент src/components/Hello.vue</p>
+<p>Весь код компоненты во Vue логически можно разделить на три части: template,
+script, style. Template отвечает за вёрстку, html-код. Script — за все скрипты, которые
+используются для добавления какой-либо логики (запросы к API, вывод информации и
+так далее). Style — за все стили компонентов.</p>
+<h2 id="_3">Выполнение лабораторной работы</h2>
+<p>Для понимания:</p>
+<div class="highlight"><pre><span></span><code>flowchart TD
+    User(["Пользователь: Открывает сайт, нажимает кнопки, вводит данные"])
+
+    subgraph Frontend ["Клиентская часть (Frontend)"]
+        UI["Vue 3 + Vuetify: Создаёт страницы, формы, таблицы и кнопки"]
+        Transport["Vue Router + Axios: Переключает страницы и отправляет HTTP-запросы"]
+    end
+
+    subgraph Backend ["Серверная часть (Backend)"]
+        Server["Django — сервер: Принимает запросы, выполняет операции и проверяет авторизацию"]
+        DB[("База данных: Хранит рейсы, самолёты, сотрудников и экипажи")]
+    end
+
+    User --&gt; UI
+    UI --&gt; Transport
+    Transport &lt;--&gt; Server
+    Server &lt;--&gt; DB
+</code></pre></div>
+<p>Как я уже писала ранее, по такому же принципу мы создаем наш проект в лабораторной работе.</p>
+<p>Что такое компонент Vue - это отдельная часть интерфейса, которую можно использовать в приложении.</p>
+<p>Например,</p>
+<ul>
+<li>Login.vue - компонент траницы входа</li>
+<li>Profile.vue — компонент профиля</li>
+</ul>
+<p>Стандартный файл Vue обычно состоит из 3х частей:</p>
+<div class="highlight"><pre><span></span><code>&lt;template&gt;
+  &lt;!-- То, что увидит пользователь --&gt;
+&lt;/template&gt;
+
+&lt;script setup&gt;
+// Логика компонента
+&lt;/script&gt;
+
+&lt;style&gt;
+/* Оформление компонента */
+&lt;/style&gt;
+</code></pre></div>
+<p>В JavaScript существуют два основных способа объявления переменных:</p>
+<div class="highlight"><pre><span></span><code>const username = 'admin'
+let age = 20
+</code></pre></div>
+<p>const - переменная, которую нельзя переназначить.</p>
+<p>let - переменная, значение которой можно менять.</p>
+<p>Функция - это блок кода, который выполняет определённое действие.</p>
+<div class="highlight"><pre><span></span><code>function sayHello() {
+  console.log('Привет')
+}
+</code></pre></div>
+<p>Понятие реактивности </p>
+<div class="highlight"><pre><span></span><code>import { ref } from 'vue'
+
+const username = ref('')
+const password = ref('')
+const error = ref('')
+</code></pre></div>
+<p>ref() создаёт реактивную переменную.</p>
+<p>Реактивность означает, что Vue отслеживает изменение значения и автоматически обновляет интерфейс, если оно используется в шаблоне.</p>
+<p>У ref значение хранится в свойстве .value.</p>
+<div class="highlight"><pre><span></span><code>const username = ref('')
+
+username.value = 'admin'
+</code></pre></div>
+<p>Но есть важная особенность в js username.value, а в шаблоне vue <p>{{ username }}</p>, vue автоматиечски извлекает значение ref в шаблоне.</p>
+<p>Это очень удобно. Представь, что пользователь вводит логин. Значение переменной изменяется, Vue замечает изменение и обновляет всё, что зависит от этой переменной.</p>
+<p>Например в моем коде,</p>
+<div class="highlight"><pre><span></span><code>&lt;v-text-field
+  v-model="username"
+  label="Логин"
+/&gt;
+</code></pre></div>
+<p>v-model связывает поле ввода с переменной. Без v-model пришлось бы самостоятельно отслеживать каждое изменение поля.</p>
+<p><img alt="" src="../images/%40.png" /></p>
+<p>computed() создаёт вычисляемое значение.</p>
+<p>onMounted()  - Это жизненный цикл компонента.</p>
+<p>onMounted выполняет функцию после того, как компонент был создан и добавлен на страницу</p>
+<p>В моем случае это нужно, чтобы автоматически загрузить записи при открытии страницы.</p>
+<h3 id="c">Теперь пробежимcя подробно по каждому файлу</h3>
+<h4 id="indexhtml">index.html</h4>
+<p>это точка входа</p>
+<div class="highlight"><pre><span></span><code>&lt;!doctype html&gt;
+&lt;html lang="ru"&gt;
+&lt;head&gt;
+  &lt;meta charset="UTF-8" /&gt;
+  &lt;meta name="viewport" content="width=device-width, initial-scale=1.0" /&gt;
+  &lt;title&gt;Аэропорт&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;div id="app"&gt;&lt;/div&gt;
+  &lt;script type="module" src="/src/main.js"&gt;&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</code></pre></div>
+<div id="app"></div>
+<ul>
+<li>контейнер, в который vue будет помещать все приложение</li>
+</ul>
+<script type="module" src="/src/main.js"></script>
+<ul>
+<li>а это подключаем главный js-файл.</li>
+</ul>
+<p>type="module" - позволяет использовать export и import</p>
+<h4 id="viteconfigjs">vite.config.js</h4>
+<div class="highlight"><pre><span></span><code>import { defineConfig } from 'vite'
+import vue from '@vitejs/plugin-vue'
+
+export default defineConfig({
+  plugins: [vue()],
+  server: { port: 5173 }
+})
+</code></pre></div>
+<p>Несложно догадаться, что этот файл отвечает за конфигурацию Vue</p>
+<p>defineConfig() - Функция Vite, которая позволяет описывать настройки проекта.</p>
+<p>plugins - Массив подключаемых плагинов.</p>
+<p>vue() - Плагин, который позволяет Vite работать с файлами .vue.</p>
+<p>server - Настройки локального сервера разработки.</p>
+<h4 id="mainjs-vue">main.js — запуск Vue</h4>
+<div class="highlight"><pre><span></span><code>import { createApp } from 'vue'
+import 'vuetify/styles'
+import '@mdi/font/css/materialdesignicons.css'
+import './style.css'
+import App from './App.vue'
+import router from './router'
+import vuetify from './plugins/vuetify'
+
+createApp(App).use(router).use(vuetify).mount('#app')
+</code></pre></div>
+<p>Импортируем функцию createApp, которая создаёт приложение Vue. </p>
+<p>Подключаем стили Vuetify.</p>
+<p>Подключаем набор иконок Material Design Icons.</p>
+<p>Подключаем собственные CSS-стили.</p>
+<p>Подключаем главный компонент приложения.</p>
+<p>Подключаем маршрутизатор.</p>
+<p>Подключаем библиотеку визуальных компонентов.</p>
+<p>Монтирование - на места наших блоков с App Vue самостоятельно будет вставлять главную компоненту App, а внутри App лежат другие компоненты</p>
+<h4 id="pluginsvuetifyjs-vuetify">plugins/vuetify.js — подключение Vuetify</h4>
+<p><div class="highlight"><pre><span></span><code>import { createVuetify } from 'vuetify'
+import * as components from 'vuetify/components'
+import * as directives from 'vuetify/directives'
+
+export default createVuetify({
+  components,
+  directives
+})
+</code></pre></div>
+createVuetify — создаёт экземпляр Vuetify.</p>
+<p>import * as components — импортирует компоненты библиотеки под общим именем components.</p>
+<p>import * as directives — импортирует директивы библиотеки.</p>
+<p>export default — экспортирует созданную конфигурацию.</p>
+<p>Например, вместо обычной HTML-кнопки: </p>
+<p><code>&lt;button&gt;Сохранить&lt;/button&gt;</code></p>
+<p>Можно использовать:</p>
+<p><code>&lt;v-btn color="primary"&gt;
+  Сохранить
+&lt;/v-btn&gt;</code></p>
+<h4 id="appvue">App.vue — главный компонент</h4>
+<p><router-view /> - Это место, в котором Vue Router отображает текущую страницу.</p>
+<p>/login — отображается Login.vue;</p>
+<p>/register — отображается Register.vue;</p>
+<p>/profile — отображается Profile.vue;</p>
+<p>/flights — отображается DataPage.vue.</p>
+<p>То есть App.vue не нужно переписывать для каждой страницы. Он содержит общую структуру, а router-view подставляет нужный компонент.</p>
+<h1 id="vue-frontened-v2">Vue Frontened v2</h1>
+<h2 id="vue">Создаем проект Vue</h2>
+<p>При создании опиралась на этот гайд: https://cli.vuejs.org/ru/guide/creating-a-project</p>
+<p><code>npm create vue@latest airport_frontend</code></p>
+<p>Проект создан, появилась папка airport_frontend</p>
+<h2 id="_4">Запускаем проект</h2>
+<p>Для запуска проекта, необходимо провалиться в папку <code>cd airport_frontend</code></p>
+<p>Затем, установим необходимые зависимости <code>npm install</code>, должна появится папка node_modules</p>
+<p>И запускаем проект командой <code>npm run dev</code></p>
+<p><img alt="" src="../images/%D1%83%D1%81%D0%BF%D0%B5%D1%85.png" /></p>
+<p>Я еще использую для заупска эту команду, так как при включенгом впн обычная команда не пускает <code>npm run dev -- --host</code></p>
+<p>Попробуем перейти по этому адресу.</p>
+<p><img alt="" src="../images/you_did_it.png" /></p>
+<p>Теперь у нас есть чистый проект-Vue.</p>
+<p>Что мы тут имеем:</p>
+<div class="highlight"><pre><span></span><code>flowchart LR
+    Root[📁 airport_frontend]
+
+    Root --&gt; NodeModules[📁 node_modules]
+    Root --&gt; Public[📁 public]
+    Root --&gt; Src[📁 src]
+    Root --&gt; IndexHtml[📄 index.html]
+    Root --&gt; PackageJson[📄 package.json]
+    Root --&gt; ViteConfig[📄 vite.config.js]
+
+    Src --&gt; Assets[📁 assets]
+    Src --&gt; Components[📁 components]
+    Src --&gt; Router[📁 router]
+    Src --&gt; Views[📁 views]
+    Src --&gt; AppVue[📄 App.vue]
+    Src --&gt; MainJs[📄 main.js]
+</code></pre></div>
+<p>node_modules - Установленные библиотеки</p>
+<p>public - Статические файлы(иконки и прочее)</p>
+<p>src - Основной исходный код приложения</p>
+<p>assets - Изображения и стили</p>
+<p>components - Переиспользуемые компоненты</p>
+<p>router - Настройка маршрутов</p>
+<p>views - Страницы приложения</p>
+<p>App.vue - Главный компонент</p>
+<p>main.js - Точка входа приложения</p>
+<p>package.json - Информация о проекте и зависимости</p>
+<h2 id="vuetify">Библиотка Vuetify</h2>
+<p>https://habr.com/ru/articles/575050/</p>
+<p>Это популярная библиотека готовых UI-компонентов для фреймворка Vue.js, построенная на принципах дизайн-системы Material Design от Google. Она позволяет собирать современные, адаптивные интерфейсы (кнопки, формы, таблицы, модальные окна) без необходимости писать CSS с нуля.</p>
+<p>Установим библиотеку vuetify <code>npm install vuetify @mdi/font</code></p>
+<p>@mdi/font — набор иконок, который мы сможем использовать.</p>
+<p>Создаем файл для Vuetify внутри src созда новую папку plugins и там создам файл vuetify.js.</p>
+<p><div class="highlight"><pre><span></span><code>import 'vuetify/styles'
+import '@mdi/font/css/materialdesignicons.css'
+
+import { createVuetify } from 'vuetify'
+import * as components from 'vuetify/components'
+import * as directives from 'vuetify/directives'
+
+const vuetify = createVuetify({
+  components,
+  directives,
+})
+
+export default vuetify
+</code></pre></div>
+Этот файл полностью настраивает библиотеку Vuetify и подготавливает её для подключения к вашему Vue-приложению.</p>
+<p>import 'vuetify/styles' — загружает базовые стили Vuetify (цвета, отступы, сетку, оформление кнопок, карточек и таблиц). Без этой строки компоненты будут выглядеть как обычный некрасивый HTML.</p>
+<p>import '@mdi/font/css/materialdesignicons.css' — подключает шрифт с иконками Material Design, чтобы в компонентах работали иконки вроде mdi-airplane или mdi-account.</p>
+<p>createVuetify — главная функция-конструктор, которая собирает плагин Vuetify воедино.</p>
+<ul>
+<li>
+<p>as components — импортирует все готовые UI-компоненты Vuetify разом (v-btn, v-card, v-table, v-text-field и т.д.) и складывает их в один объект components.</p>
+</li>
+<li>
+<p>as directives — импортирует все директивы Vuetify (специальные атрибуты для HTML-тегов, например, v-ripple для эффекта «волны» при клике или v-scroll для отслеживания прокрутки).</p>
+</li>
+</ul>
+<h2 id="vuetify_1">Подключаем Vuetify к приложению</h2>
+<p>Открываем файл main.js </p>
+<div class="highlight"><pre><span></span><code>import './assets/main.css'
+
+import { createApp } from 'vue'
+import App from './App.vue'
+import router from './router'
+import vuetify from './plugins/vuetify'
+
+
+createApp(App).use(router).use(vuetify).mount('#app')
+</code></pre></div>
+<p>Что мы тут делаем?</p>
+<p>createApp(App) — создаём приложение на основе главного компонента.</p>
+<p>.use(router) — подключаем маршрутизацию.</p>
+<p>.use(vuetify) — подключаем библиотеку интерфейса.</p>
+<p>.mount('#app') — помещаем приложение в HTML-элемент с id="app".</p>
+<p>Vue Router позволяет открывать разные страницы приложения без полной перезагрузки сайта.</p>
+<h2 id="_5">Создаем страницы</h2>
+<p>В папке src/views создаем файлы(компоненты)</p>
+<p>views (или pages) во Vue — это папка для целых страниц сайта, которые привязаны к конкретным URL-адресам (маршрутам) через Vue Router.</p>
+<p>Создаем src/router/index.js и заполняем маршрутами.</p>
+<div class="highlight"><pre><span></span><code>import { createRouter, createWebHistory } from 'vue-router'
+
+import Login from '../views/Login.vue'
+import Register from '../views/Register.vue'
+import Dashboard from '../views/Dashboard.vue'
+import Profile from '../views/Profile.vue'
+import Flights from '../views/Flights.vue'
+import Aircraft from '../views/Aircraft.vue'
+import Employees from '../views/Employees.vue'
+import Crews from '../views/Crews.vue'
+import Reports from '../views/Reports.vue'
+
+const routes = [
+  { path: '/', component: Login },
+  { path: '/login', component: Login },
+  { path: '/register', component: Register },
+  { path: '/dashboard', component: Dashboard },
+  { path: '/profile', component: Profile },
+  { path: '/flights', component: Flights },
+  { path: '/aircraft', component: Aircraft },
+  { path: '/employees', component: Employees },
+  { path: '/crews', component: Crews },
+  { path: '/reports', component: Reports }
+]
+
+const router = createRouter({
+  history: createWebHistory(),
+  routes
+})
+
+export default router
+</code></pre></div>
+<p>Подключаем созданные страницы </p>
+<p>В routes создаем список маршрутов</p>
+<p>path - адрес страницы</p>
+<p>createRouter — создаём маршрутизатор.</p>
+<p>createWebHistory — используем обычные URL без символа #.</p>
+<p>export default router — передаём маршрутизатор в main.js.</p>
+<p>Если смотреть на структуру App.vue</p>
+<ul>
+<li>v-app — корневой контейнер Vuetify.</li>
+<li>v-app-bar — верхняя панель.</li>
+<li>v-main — основная область приложения.</li>
+<li>v-container — контейнер для содержимого.</li>
+<li>router-view — место, в котором отображается выбранная страница.</li>
+</ul>
+<p>Важно! Перед тем как пользоваться роутером, его надо установить npm install vue-router</p>
+<h2 id="_6">Создадим общее меню навигации</h2>
+<p>Сделаем общее енб навигации, чтобы не приходилось вводить адреса вручную</p>
+<p>Откроем главную компоненту App.vue и добавим навигационное меню.</p>
+<p><v-app> — главный каркас всего приложения</p>
+<p>Это обязательный корневой контейнер, внутри которого должно лежать всё ваше Vuetify-приложение.</p>
+<p><v-main> — рабочая область для основного контента</p>
+<p>Это контейнер, куда помещается главное содержимое ваших страниц (у вас внутри него лежит <router-view />).
+• Зачем нужен: он автоматически подстраивает свои отступы под соседние панели (<v-app-bar>, <v-navigation-drawer>, <v-footer>).
+• Как это работает в вашем коде: ваша верхняя синяя панель <v-app-bar> закреплена сверху экрана и имеет высоту ~64 пикселя. Если бы <router-view /> лежал в обычном <div>, шапка просто наехала бы сверху на текст страницы и перекрыла его. А <v-main> сам узнаёт у <v-app> высоту шапки и автоматически сдвигает контент вниз ровно на эти 64 пикселя.</p>
+<p>• <v-app> — «дом», в котором есть электричество (темы) и разметка.
+• <v-app-bar> — верхняя панель навигации с кнопками.
+• <v-main> — основная комната, которая сама отодвигается от верхней панели, чтобы ничего не перекрывалось.
+• <v-container> — аккуратные отступы слева и справа от краёв экрана.
+• <router-view /> — место, куда подставляется текущая открытая страница из папки views/ (Flights.vue, Aircraft.vue и т.д.).</p>
+<h2 id="loginvue">Страница авторизаци Login.vue</h2>
+<div class="highlight"><pre><span></span><code>&lt;template&gt;
+  &lt;v-container&gt;
+    &lt;v-row justify="center"&gt;
+      &lt;v-col cols="12" md="4"&gt;
+
+        &lt;h1 class="text-center mb-5"&gt;
+          Вход администратора
+        &lt;/h1&gt;
+
+        &lt;v-text-field
+          label="Логин"
+          variant="outlined"
+        /&gt;
+
+        &lt;v-text-field
+          label="Пароль"
+          type="password"
+          variant="outlined"
+        /&gt;
+
+        &lt;v-btn
+          color="primary"
+          block
+        &gt;
+          Войти
+        &lt;/v-btn&gt;
+
+      &lt;/v-col&gt;
+    &lt;/v-row&gt;
+  &lt;/v-container&gt;
+&lt;/template&gt;
+</code></pre></div>
+<p>v-container - Контейнер для размещения элементов страницы. Помогает организовать содержимое.</p>
+<p>v-row - Создаёт строку в сетке Vuetify.</p>
+<p>justify="center" выравнивает содержимое строки по горизонтали по центру.</p>
+<p>v-col  - Создаёт колонку внутри строки.</p>
+<p>type="password" - Он указывает браузеру скрывать вводимые символы пароля.</p>
+<p>v-btn - Кнопка Vuetify.</p>
+<p>color="primary" — основной цвет темы.</p>
+<p>block — кнопка занимает всю доступную ширину.</p>
+<h3 id="v-model-javascript">v-model связывает поле ввода с переменной JavaScript.</h3>
+<p>Теперь, когда пользователь вводит текст, значение переменной login автоматически обновляется.</p>
+<p>Теперь доваляем логику в Login.vue </p>
+<div class="highlight"><pre><span></span><code>&lt;template&gt;
+  &lt;v-container&gt;
+    &lt;v-row justify="center"&gt;
+      &lt;v-col cols="12" sm="6" md="4"&gt;
+
+        &lt;h1 class="text-center mb-5"&gt;
+          Вход админа
+        &lt;/h1&gt;
+
+        &lt;v-text-field
+          label="Логин"
+          v-model="login"
+        /&gt;
+
+        &lt;v-text-field
+          label="Пароль"
+          v-model="password"
+          type="password"
+        /&gt;
+
+        &lt;v-btn
+          color="primary"
+          block
+          @click="loginUser"
+        &gt;
+          Войти
+        &lt;/v-btn&gt;
+
+        &lt;p class="mt-4"&gt;
+          Введённый логин: {{ login }}
+        &lt;/p&gt;
+
+      &lt;/v-col&gt;
+    &lt;/v-row&gt;
+  &lt;/v-container&gt;
+&lt;/template&gt;
+
+&lt;script setup&gt;
+import { ref } from 'vue'
+
+const login = ref('')
+const password = ref('')
+
+function loginUser() {
+  console.log('Логин:', login.value)
+  console.log('Пароль введён')
+}
+&lt;/script&gt;
+</code></pre></div>
+<p>@click="loginUser"</p>
+<p>Это обработчик события нажатия.</p>
+<p>Когда пользователь нажимает кнопку, вызывается функция loginUser.</p>
+<p>Знак @ — сокращённая запись директивы v-on.</p>
+<script setup>
+
+Это блок JavaScript внутри Vue-компонента.
+
+setup — специальный режим Vue, который позволяет объявлять переменные и функции, доступные непосредственно в шаблоне.
+
+import { ref } from 'vue'
+
+Импортируем функцию ref из Vue.
+
+Она позволяет создавать реактивные переменные.
+
+const login = ref('')
+
+Создаём реактивную переменную login.
+- const — объявление переменной.
+- ref() — создание реактивного значения.
+- '' — начальное значение, пустая строка.
+Аналогично создаём переменную пароля:
+const password = ref('')
+
+
+Что такое реактивность?
+
+Реактивность — это механизм Vue, благодаря которому интерфейс автоматически обновляется при изменении данных.
+
+Например, пользователь вводит admin, и Vue автоматически обновляет отображаемый логин.
+
+v-model="login"
+
+Связывает текстовое поле с переменной login.
+
+То же самое происходит с паролем.
+
+@click="loginUser"
+
+Это обработчик события нажатия.
+
+Когда пользователь нажимает кнопку, вызывается функция loginUser.
+
+Знак @ — сокращённая запись директивы v-on.
+
+login.value
+
+В JavaScript для получения значения из переменной ref используется .value.
+
+Например:
+console.log(login.value)
+
+
+Выводит введённый логин в консоль браузера.
+
+{{ login }}
+
+Это интерполяция Vue — способ вывести значение переменной непосредственно в шаблоне.
+
+
+
+## Profile.vue
+
+Здесь пользователь должен иметь возможность просматривать свои данные и редактировать их.
+
+
+Базовую реализацию всех интерфейсов я сделала.
+
+## Подключим Vue к Django
+
+Установим библиотеку `npm install axios`
+
+Axios — библиотека, которая позволяет Vue отправлять HTTP-запросы на Django.
+
+Создадим папку src/api
+
+Внутри неё создадим файл:
+
+axios.js
+
+<div class="highlight"><pre><span></span><code>import axios from 'axios'
+
+const api = axios.create({
+  baseURL: 'http://127.0.0.1:8000/airport/',
+})
+
+export default api
+</code></pre></div>
+
+
+axios.create() создаёт настроенное подключение.
+
+baseURL — адрес нашего Django API.
+
+export default api позволяет использовать это подключение на разных страницах Vue.
+
+
+## Запускаем Django
+
+Переходим в папку с нашим django-приложением `cd ..\lab3`
+
+Запускаем сервер: `python manage.py runserver`
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": [], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>
