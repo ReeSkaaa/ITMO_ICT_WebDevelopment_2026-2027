@@ -1433,3 +1433,129 @@ class EmployeeDetailView(generics.RetrieveAPIView):
 
 ![](images/puskin_users_me.png)
 
+
+
+1) Марка самолета, котора летает чаще всего по маршруту
+```commandline
+>>> route = Route.objects.filter(
+...     departure_point__airport_name="Пулково",
+...     destination_point__airport_name__icontains="Сочи"
+... ).first()
+>>> most_frequent_type = (
+...     Flight.objects.filter(route=route)
+...     .values(
+...         "aircraft__aircraft_type__aircraft_type_id",
+...         "aircraft__aircraft_type__manufacturer_name",
+...         "aircraft__aircraft_type__model"
+...     )
+...     .annotate(flights_count=Count("flight_id"))
+...     .order_by("-flights_count")
+...     .first()
+... )
+>>> 
+>>> print(most_frequent_type)
+{'aircraft__aircraft_type__aircraft_type_id': 1, 'aircraft__aircraft_type__manufactu
+rer_name': 'Boeing Commercial Airplanes', 'aircraft__aircraft_type__model': 'Boeing 737-800', 'flights_count': 1}
+
+```
+
+
+2) Выбрать маршрут/маршруты, по которым летают рейсы, заполненные менее чем на XX %
+
+```commandline
+threshold = 95.0  # Укажите нужный порог (XX %), например 95% или 50%
+
+underfilled_routes = (
+    Route.objects.annotate(
+        fill_percent=ExpressionWrapper(
+            F("flights__sold_tickets") * 100.0 / F("flights__aircraft__seat_count"),
+            output_field=FloatField()
+        )
+    )
+    .filter(fill_percent__lt=threshold)
+    .distinct()
+)
+
+print(list(underfilled_routes))
+
+
+
+print(list(underfilled_routes))
+[<Route: Пулково -> Международный аэропорт Сочи им. В. И. Севастьянова>, <Route: Шереметьево -> Международный аэропорт Сочи им. В. И. Севастьянова>]
+
+```
+
+
+3) Определить наличие свободных мест на заданный рейс
+```commandline
+
+flight = Flight.objects.select_related("aircraft").get(flight_number="SU-6561")
+free_seats = flight.aircraft.seat_count - flight.sold_tickets
+has_free_seats = free_seats > 0
+
+print(f"Рейс {flight.flight_number}: свободно {free_seats} мест (есть места: {has_free_seats})")
+
+
+
+Рейс SU-6561: свободно 25 мест (есть места: True)
+
+```
+
+4) Определить количество самолётов, находящихся в ремонте
+
+
+```commandline
+
+in_repair_count = Aircraft.objects.filter(technical_status__icontains="ремонт").count()
+print("Самолётов в ремонте:", in_repair_count)
+
+Самолётов в ремонте: 0
+
+```
+
+5) Определить количество работников компании-авиаперевозчика
+```commandline
+airline_name = "Аэрофлот"
+
+employees_count = Employee.objects.filter(
+    company__company_name=airline_name,
+    end_date__isnull=True
+).count()
+
+print(f"Количество работников ({airline_name}):", employees_count)
+
+Количество работников (Аэрофлот): 5
+
+```
+
+6) Отчёт о бортах компании-владельца по маркам с характеристикой марки
+
+```commandline
+>>> airline = Airline.objects.get(name="Аэрофлот")
+
+# Общее количество бортов компании
+>>> total_aircrafts = Aircraft.objects.filter(airline=airline).count()
+>>> print(f"Всего бортов у {airline.name}: {total_aircrafts}")
+Всего бортов у Аэрофлот: 3
+
+# Количество бортов по каждой марке с характеристиками
+>>> report = (
+...     AircraftType.objects.filter(aircrafts__airline=airline)
+...     .annotate(board_count=Count("aircrafts"))
+...     .values("manufacturer", "model_name", "description", "board_count")
+... )
+>>> for item in report:
+...     print(item)
+{'manufacturer': 'Airbus', 'model_name': 'A320neo', 'description': 'Узкофюзеляжный среднемагистральный лайнер', 'board_count': 2}
+{'manufacturer': 'Boeing', 'model_name': '737-800', 'description': 'Узкофюзеляжный реактивный пассажирский самолёт', 'board_count': 1}
+
+```
+```commandline
+
+
+Компания: Аэрофлот | Всего бортов: 2
+
+
+Марка: Airbus Airbus A320neo | Бортов: 1 | Характеристика: Улучшенная версия узкофюзеляжного лайнера с новыми экономичными двигателями и законцовками крыла.
+Марка: Boeing Commercial Airplanes Boeing 737-800 | Бортов: 1 | Характеристика: Узкофюзеляжный среднемагистральный пассажирский самолет семейства Next Generation.  
+```

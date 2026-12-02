@@ -64,7 +64,7 @@ class EmployeeSerializer(serializers.ModelSerializer):
 class UserDetailSerializer(serializers.ModelSerializer):
     class Meta:
         model = Employee
-        # Выводим всю информацию о пользователе, кроме зашифрованного пароля
+        # Выводим всю информацию о пользователе, кроме пароля
         exclude = ['password']
 
 
